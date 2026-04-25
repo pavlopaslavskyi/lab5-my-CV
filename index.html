@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Паславський Павло Романович</title>
+</head>
+<body>
+
+<header>
+    <h1>Паславський Павло Романович</h1>
+    <p>Студент 2 курсу</p>
+
+    <img src="img.jpg" alt="Фото Паславського Павла Романовича" width="200">
+
+    <div class="theme-switch">
+        <label for="themeToggle">Нічний режим</label>
+        <input type="checkbox" id="themeToggle">
+    </div>
+</header>
+
+<section>
+    <h2>Контактна інформація</h2>
+    <p>Email: pavlo@example.com</p>
+    <p>Телефон: +380000000000</p>
+    <p>Місто: Львів, Україна</p>
+    <p>
+        GitHub:
+        <a href="https://github.com/pavlopaslavskyi" target="_blank">
+            github.com/pavlopaslavskyi
+        </a>
+    </p>
+</section>
+
+<section>
+    <h2>Про себе</h2>
+    <p>
+        Я студент другого курсу у сфері інформаційних технологій.
+        Цікавлюся програмуванням, комп'ютерними мережами та базами даних.
+        Постійно вдосконалюю свої технічні навички та прагну розвиватись
+        у сфері розробки програмного забезпечення.
+    </p>
+</section>
+
+<section>
+    <h2>Освіта</h2>
+    <p>
+        Студент 2 курсу спеціальності інформаційні технології.
+    </p>
+</section>
+
+<section>
+    <h2>Технічні навички</h2>
+    <ul>
+        <li>Бази даних (SQL)</li>
+        <li>Комп'ютерні мережі</li>
+        <li>Python</li>
+        <li>C</li>
+        <li>C++</li>
+        <li>C#</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Особисті навички</h2>
+    <ul>
+        <li>Комунікабельність</li>
+        <li>Вміння працювати в команді</li>
+        <li>Аналітичне мислення</li>
+        <li>Відповідальність</li>
+        <li>Швидке навчання</li>
+    </ul>
+</section>
+
+<section id="comments-section">
+    <h2>Коментарі попередніх роботодавців</h2>
+    <div id="comments-container">
+        <p>Коментарі завантажуються...</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Паславський Павло Романович</p>
+    <div id="browser-info"></div>
+</footer>
+
+<div class="modal" id="feedbackModal">
+    <div class="modal-content">
+        <span class="close-btn" id="closeModal">&times;</span>
+        <h2>Форма зворотного зв'язку</h2>
+        <form action="https://formspree.io/f/xkoppedp" method="POST">
+            <input type="text" name="name" placeholder="Ваше ім’я" required>
+            <input type="email" name="email" placeholder="Ваш email" required>
+            <input type="tel" name="phone" placeholder="Номер телефону" required>
+            <textarea name="message" placeholder="Ваше повідомлення" rows="5" required></textarea>
+            <button type="submit">Відправити</button>
+        </form>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
